@@ -1,0 +1,71 @@
+body{
+    font-family: 'Montserrat';
+    font-size: 60px;
+    font-weight: 600;
+}
+
+.contant {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    letter-spacing: 10px;
+    text-transform:uppercase;
+}
+
+.contant--one{
+    background-color: #911e42;
+    color: #fccd76;
+
+}
+
+.contant--two{
+
+}
+.contant--three{
+
+}
+.btn-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    cursor: pointer;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    font-size: 20px;
+    /* Убираем лишние повторы position и bottom */
+    transition: right 0.3s ease, background-color 0.3s;
+}
+
+
+.btn-top i {
+    display: inline-block;
+
+}
+
+/* Если есть класс flip — разворачиваем иконку */
+.btn-top i {
+    transform: rotate(180deg);
+}
+.btn-top.show{
+    right: -400px;
+
+}
+
+.btn-top:hover {
+
+    animation: icon 1s ease-in-out;
+}
+
+@keyframes icon {
+    0%,50%, 100% {
+        bottom: 20px;
+    }
+    75% {
+        bottom: 27px;
+    }
+}
